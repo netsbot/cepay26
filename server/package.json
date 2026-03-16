@@ -1,0 +1,15 @@
+{
+  "name": "server",
+  "version": "0.0.1",
+  "type": "module",
+  "dependencies": {
+    "socket.io": "^4.8.3",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "start": "npx tsx --env-file=.env --watch src/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.2"
+  }
+}
